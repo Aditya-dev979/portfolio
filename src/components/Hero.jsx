@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
+import chatbotImg from "../assets/chatbot.webp"; // ✅ imported image
 
 const Hero = () => {
   const [text, setText] = useState("");
@@ -26,7 +27,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="min-h-screen flex flex-col-reverse md:flex-row items-center justify-center gap- md:gap-16 px-5 sm:px-8 md:px-20 
+      className="min-h-screen flex flex-col-reverse md:flex-row items-center justify-center md:gap-16 px-5 sm:px-8 md:px-20 
       bg-linear-to-br from-[#00111f] via-[#002a45] to-[#003a60] text-white relative overflow-hidden pt-10 md:pt-0"
     >
       {/* Glow Background */}
@@ -89,7 +90,7 @@ const Hero = () => {
         {/* Profile image */}
         <div className="relative w-40 h-40 sm:w-52 sm:h-52 md:w-72 md:h-72 rounded-full p-[3px] bg-linear-to-tr from-cyan-500 to-blue-600 shadow-[0_0_30px_rgba(56,189,248,0.4)] animate-pulse">
           <img
-            src="src/assets/chatbot.webp"
+            src={chatbotImg} // ✅ Imported image used here
             alt="Aditya Jangir"
             className="rounded-full w-full h-full object-cover border-4 border-[#00111f]"
           />
