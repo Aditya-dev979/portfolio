@@ -5,23 +5,37 @@ const projects = [
   {
     id: 1,
     title: "AI Resume Builder",
-    description: "Build smart, ATS-friendly resumes using AI.",
-    img: 'src/assets/chatbot.webp',
+    description: "An advanced AI tool that builds professional, ATS-friendly resumes instantly.",
+    img: "src/assets/resume.webp",
     link: "https://your-ai-resume-demo.com",
   },
   {
     id: 2,
-    title: "Portfolio Website",
-    description: "Personal portfolio built with React & Framer Motion.",
-    img: 'src/assets/cloud.webp',
-    link: "https://your-portfolio.com",
+    title: "Cloud Management System",
+    description: "A responsive platform to manage and monitor cloud resources efficiently.",
+    img: "src/assets/cloud.webp",
+    link: "https://your-cloud-demo.com",
   },
   {
     id: 3,
-    title: "E-Commerce Dashboard",
-    description: "Modern admin dashboard with analytics & charts.",
-    img: 'src/assets/ecom.webp',
-    link: "https://your-dashboard-demo.com",
+    title: "ChatBot Application",
+    description: "Interactive AI-powered chatbot built with React and OpenAI API integration.",
+    img: "src/assets/chatbot.webp",
+    link: "https://your-chatbot-demo.com",
+  },
+  {
+    id: 4,
+    title: "LMS Website",
+    description: "A modern Learning Management System with course tracking, tests, and dashboards.",
+    img: "src/assets/lms.webp",
+    link: "https://your-lms-demo.com",
+  },
+  {
+    id: 5,
+    title: "E-Commerce Website",
+    description: "Full-featured eCommerce website with cart, payments, and real-time analytics.",
+    img: "src/assets/ecom.webp",
+    link: "https://your-ecommerce-demo.com",
   },
 ];
 
@@ -29,7 +43,7 @@ const Projects = () => {
   return (
     <section id="projects" className="relative bg-[#00111f] py-20 text-white">
       <motion.h2
-        className="text-center text-3xl font-semibold text-transparent bg-clip-text bg-linear-to-r from-cyan-400 to-blue-400 mb-10"
+        className="text-center text-3xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400 mb-10"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -41,7 +55,7 @@ const Projects = () => {
         {projects.map((proj) => (
           <motion.div
             key={proj.id}
-            className="relative group rounded-2xl overflow-hidden shadow-lg border border-cyan-500/10 bg-linear-to-br from-[#002a45] to-[#003a60]"
+            className="relative group rounded-2xl overflow-hidden shadow-lg border border-cyan-500/10 bg-gradient-to-br from-[#002a45] to-[#003a60]"
             whileHover={{ scale: 1.03 }}
             transition={{ duration: 0.3 }}
           >
@@ -58,7 +72,7 @@ const Projects = () => {
                 href={proj.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-linear-to-r from-cyan-400 to-blue-400 text-white px-5 py-2 rounded-full font-medium hover:shadow-[0_0_20px_#00e5ff] transition-all"
+                className="bg-gradient-to-r from-cyan-400 to-blue-400 text-white px-5 py-2 rounded-full font-medium hover:shadow-[0_0_20px_#00e5ff] transition-all"
               >
                 View Project
               </a>
