@@ -36,14 +36,14 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative bg-gradient-to-br from-[#00111f] via-[#002a45] to-[#003a60] text-white py-20 px-6 overflow-hidden"
+      className="relative bg-linear-to-br from-[#00111f] via-[#002a45] to-[#003a60] text-white py-20 px-6 overflow-hidden"
     >
       {/* Background Glow */}
       <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_bottom_right,rgba(0,180,255,0.15),transparent_70%)]"></div>
 
       {/* Title */}
       <motion.h2
-        className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400 text-center mb-12"
+        className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-cyan-400 to-blue-400 text-center mb-12"
         initial={{ opacity: 0, y: -20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -96,7 +96,7 @@ const Contact = () => {
           className={`mt-3 py-3 rounded-lg font-semibold text-white transition-all duration-300 shadow-lg ${
             loading
               ? "bg-gray-500 cursor-not-allowed"
-              : "bg-gradient-to-r from-cyan-500 to-blue-600 hover:shadow-blue-600/40 shadow-cyan-500/30"
+              : "bg-linear-to-r from-cyan-500 to-blue-600 hover:shadow-blue-600/40 shadow-cyan-500/30"
           }`}
         >
           {loading ? "Sending..." : "Send Message 🚀"}

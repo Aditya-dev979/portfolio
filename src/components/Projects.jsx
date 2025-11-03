@@ -43,7 +43,7 @@ const Projects = () => {
   return (
     <section id="projects" className="relative bg-[#00111f] py-20 text-white">
       <motion.h2
-        className="text-center text-3xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400 mb-10"
+        className="text-center text-3xl font-semibold text-transparent bg-clip-text bg-linear-to-r from-cyan-400 to-blue-400 mb-10"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -55,7 +55,7 @@ const Projects = () => {
         {projects.map((proj) => (
           <motion.div
             key={proj.id}
-            className="relative group rounded-2xl overflow-hidden shadow-lg border border-cyan-500/10 bg-gradient-to-br from-[#002a45] to-[#003a60]"
+            className="relative group rounded-2xl overflow-hidden shadow-lg border border-cyan-500/10 bg-linear-to-br from-[#002a45] to-[#003a60]"
             whileHover={{ scale: 1.03 }}
             transition={{ duration: 0.3 }}
           >
@@ -72,7 +72,7 @@ const Projects = () => {
                 href={proj.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-gradient-to-r from-cyan-400 to-blue-400 text-white px-5 py-2 rounded-full font-medium hover:shadow-[0_0_20px_#00e5ff] transition-all"
+                className="bg-linear-to-r from-cyan-400 to-blue-400 text-white px-5 py-2 rounded-full font-medium hover:shadow-[0_0_20px_#00e5ff] transition-all"
               >
                 View Project
               </a>
